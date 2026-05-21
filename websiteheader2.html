@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koffee Shop</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin:0;
+            font-family:Georgia, 'Times New Roman', Times, serif;
+            color:white;
+            background: black;
+        }
+        .site-header{
+         position: fixed;
+         top:0;
+         left:0;
+         right:0;
+         display: flex;
+         align-items: center;
+         justify-content: space-between;
+         padding:25px 48px;
+         z-index: 30;
+         /* deg itu adalah derajat di dalam css  */
+         background: linear-gradient(180deg, rgb(72, 37, 37), transparent);
+       
+        }
+    .brand{
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-size:45px;
+        font-weight:700;
+        letter-spacing: 2px;
+    }
+    .nav {
+        display: flex;
+         /* gap itu adalah memisahkan karakter/text  */
+       gap:23px;
+       align-items: center;
+       font-weight: 600;
+    }
+
+    .nav a{
+        color:antiquewhite;
+        text-decoration: none;
+        position: relative;
+        transition: color 0.3s ease;
+    }
+    .nav a.active {
+     color:rgb(149, 246, 124);
+    }
+
+    .nav a::after{
+        content:"";
+        position:absolute;
+        bottom:-5px;
+        left:0;
+        top:0;
+        width:3px;
+        height:2px;
+        background: rgb(214, 158, 54);
+        transition: width 0.3s ease;
+    }
+
+    .nav a:hover{
+        color:rgb(188, 184, 184);
+    }
+    .nav a:hover::after{
+        width:100%;
+    }
+    .hero {
+        display:flex;
+        align-items:center;
+        justify-content: center;
+        text-align:center;
+        border: 2px solid green;
+        padding: 160px 28px 80px;
+        background-image: url('kopi.jpg');
+        background-size: cover;
+        background-position: center center;
+        position:relative;
+    }
+   
+    .hero::before {
+        content:"";
+        position:absolute;
+        z-index: 0;
+        inset:0;
+    }
+.hero-inner {
+    position:relative;
+     /* z-index digunakan untuk garis miring / diagonal pada index */
+     /* y-index digunakan untuk garis tegak lurus / vertikal pada index */
+     /* x-index digunakan untuk garis mendatar / horizontal pada index */
+     z-index: 2;
+    max-width: 1200px;
+    width:100%;
+    margin: 0 auto;
+   
+}
+
+.subhead {
+    color:rgb(237, 237, 19);
+    font-size:30px;
+    margin-bottom:10px;
+    font-weight:700;
+    
+}
+.headline{
+    font-size:120px;
+    line-height: 0.9;
+    font-weight: 700;
+    letter-spacing: 6px;
+    margin:12px 0 18px;
+    color:azure;
+    text-transform: uppercase;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+.since{
+    font-size:30px;
+    font-weight:700;
+    margin-top:6px;
+    letter-spacing: 3px;
+}
+.hint{
+    position: fixed;
+    left:0;
+    right:0;
+    bottom:14px;
+    text-align: center;
+    font-size:13px;
+    color:white;
+    z-index:40;
+}
+
+
+
+
+
+
+
+    
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand">Koffe</div>
+        <nav class="nav">
+            <a href="" class="active">Home</a>
+            <a href="">About</a>
+            <a href="">Services</a>
+            <a href="">Menu </a>
+            <a href="">Contact</a>
+       </nav>
+
+    </header>
+
+    <main>
+        <section class="hero" role="banner">
+            <div class="arrow-left"></div>
+            <div class="hero-inner">
+                <div class="subhead">Up Have Been Serving</div>
+                <div class="headline">COFFEE</div>
+                <div class="since">Since 1950</div>
+                </div>
+            
+            <div class="arrow-right"></div>
+        </section>
+        <div class="hint">Copyright @2010</div>
+    </main>
+    
+</body>
+</html>

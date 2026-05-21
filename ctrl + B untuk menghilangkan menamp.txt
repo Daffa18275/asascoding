@@ -1,0 +1,12 @@
+shortcut yang dipakai dibahasa coding
+
+ctrl + B untuk menghilangkan /menampilkan slidebar disebelah kiri
+alt + TAB untuk melihat halaman berikutnya
+ctrl + + untuk zoom in pada code
+ctrl + - untuk zoom out pada code
+alt + Z untuk merapikan halaman pade code coding ( visual code )
+shif + alt kebawah
+ctrl + s save
+ctrl + c untuk mengcopy
+ctrl +v untuk paste 
+ctrl + atas,Bawah,kiri dan kanan untuk blok code

@@ -1,0 +1,20 @@
+tr
+{
+padding:16px;
+border-radius: 3px;
+}
+
+td{
+    background-color: rgb(112, 8, 8);
+    padding:10px;
+}
+
+td:nth-chlid(even)
+{
+    background-color: rgb(112, 8, 8);
+}
+
+td :hover
+{
+    background-color: yellow;
+}

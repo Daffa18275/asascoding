@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Train dOG WEBSITE</title>
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoes UI", sans-serif;
+}
+body{
+    background: #0f0f0f;
+    color: #111;
+}
+.navbar {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    background: white;
+
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+.navbar nav a{
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.btn-login {
+    background: brown;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+}
+.hero{
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.hero-slides{
+    display: flex;
+    width: 300%;
+    height: 100%;
+    transition: margin-left 0.8s ease;
+}
+.hero-slide{
+    width: 33.333%;
+    position: relative;
+    background: cover;
+    background-position:center ;
+}
+
+.bg1 {
+    background:url(kopi.jpg) ;
+    background-size: 1400px;
+}
+.bg2 {
+    background:orange ;
+}
+.bg3 {
+    background:blue ;
+}
+.hero-slide::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgb(0,0,0,0.55);
+}
+.hero-content{
+    position: absolute;
+    left: 8%;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    z-index: 1;
+
+}
+.hero-content h1{
+    font-size: 60px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+
+}
+.hero-content p{
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+.btn-main {
+    background:#896129;
+    color: white;
+    padding: 14px 32px;
+    border-radius: 30px;
+    text-decoration: none;
+    display: inline-block;
+}
+.btn-main:hover{
+    background: orange;
+}
+
+/*hero nav*/
+.hero input {
+    display: none;
+}
+
+#h1:checked ~ .hero-slides { margin-left: 0;}
+#h2:checked ~ .hero-slides { margin-left: -100%;}
+#h3:checked ~ .hero-slides { margin-left: -200%;}
+
+.hero-nav {
+    position: absolute;
+    bottom: 40px;
+    left: 8%;
+    display: flex;
+    gap: 12px;
+}
+.hero-nav label{
+    width: 12px;
+    height: 12px;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.5;
+    cursor: pointer;
+
+}
+
+#h1:checked ~ .hero-nav label:nth-child(1),
+#h2:checked ~ .hero-nav label:nth-child(2),
+#h3:checked ~ .hero-nav label:nth-child(3) {
+    opacity: 1;
+}
+
+.navbar {
+            background: #896129;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+            height: 70px;
+     }
+
+     .navbar .logo {
+        font-size: 1.8rem;
+        font-weight: bold;
+        color: orange;
+        text-decoration: none;
+        letter-spacing: 1px;
+     }
+     .navbar .logo span{
+        color: white;
+    }
+
+     .navbar .nav-links {
+        display: flex;
+        list-style: none;
+     }
+
+     .navbar .nav-links li {
+        margin-left: 2rem;
+     }
+
+     .navbar .nav-links a {
+        color: #333;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 1rem;
+        position: relative;
+        transition: all 0.3s ease;
+        padding: 0.5rem 0;
+        color: white;
+        
+     }
+
+     .navbar .nav-links a::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background: linear-gradient(45deg, #667eea, #764ba2);
+        transition: width 0.3 ease;
+     }
+
+     .navbar .nav-links a:hover::after {
+        width: 100%;
+     }
+
+     .navbar .nav-links a:hover {
+        color: #667eea;
+        transform: translateY(-2px);
+     }
+
+     .navbar .nav-links a.active {
+        color: #667eea;
+     }
+
+     .navbar .nav-links a.active::after {
+        width: 100%;
+     }
+
+     .content {
+        padding: 2rem;
+        margin-top: 90px;
+        max-width: 1200px;
+        margin-left: auto;
+        margin-right: auto;
+     }
+
+     .zero {
+        text-align: center;
+        padding-top: 100px;
+       
+        backdrop-filter: blur(10px);
+     }
+
+     .hero h1 {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+        color: white;
+     }
+
+     .zero p {
+        font-size: 16px;
+        color: black;
+        line-height: 1.6;
+     }
+
+     /* Hamburger Menu Styles */
+     .hamburger {
+        display: none;
+        flex-direction: column;
+        cursor: pointer;
+        padding: 0.5rem;
+     }
+
+     .hamburger span {
+        width: 25px;
+        height: 3px;
+        background: #333;
+        margin: 3px 0;
+        transition: 0.3s;
+     }
+
+     #menu-toggle {
+        display: none;
+     }
+
+     #menu-toggle:checked ~ .hamburger span:nth-child(1) {
+        transform: rotate(-45deg) translate(-5px, 6px);
+     }
+
+     #menu-toggle:checked ~ .hamburger span:nth-child(2) {
+        opacity: 0;
+     }
+
+     #menu-toggle:checked ~ .hamburger span:nth-child(3) {
+        transform: rotate(45deg) translate(-5px, -6px);
+     }
+
+     @media (max-width: 768px) {
+        .navbar {
+            padding: 0 1rem;
+            height: 60px;
+        }
+
+        .navbar .logo {
+            font-size: 1.5rem;
+        }
+
+        .hamburger {
+            display: flex;
+        }
+
+        .navbar .nav-links {
+            position: absolute;
+            top: 60px;
+            left: 0;
+            right: 0;
+            background: rgba(225, 225, 225, 0.95);
+            flex-direction: column;
+            padding: 1rem 0;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+            transform: translateY(-100%);
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            
+        }
+
+         #menu-toggle:checked ~ .nav-links {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+     }
+
+     .navbar .nav-links li {
+        margin: 0.5rem 0;
+        text-align: center;
+     }
+    }
+    .chat{
+        background: darkgreen;
+        color: white;
+        border-radius: 20px;
+        width: 70px;
+        height: 40px;
+        
+    }
+    .chat:hover{
+        background: black;
+    }
+    .services{
+       
+        background: white;
+        height: 1000px;
+    }
+    .btnn a:hover{
+    background-color: orange;
+    border-radius: 17px;
+    color: white;
+    width: 70px;
+    height: 20px;
+    position: center;
+    transition: 0.3s;
+    padding-left: 7px;
+}
+
+.services{
+    width: 100%;
+    height: 650px;
+    background:black;
+    position: absolute;
+    margin-bottom:-1250px;
+    border-radius: 30px;
+
+}
+.section-title {
+    font-size: 40px;
+    font-weight: 600;
+    text-align:center;
+    position: relative;
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+    color: black;
+    background: white;
+    
+}
+.section-title span{
+    color:  orange;
+}
+.sectiono-title {
+    font-size: 17px;
+    font-weight: 20;
+    text-align: center;
+    position: relative;
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+    color: black;
+}
+
+.section-title::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%);
+    width: 60px;
+    height: 4%;
+    
+}
+.about-me {
+    padding: 100px 0;
+    background-color: black;
+
+}
+
+.about-me-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+
+}
+
+.about-image-container {
+    flex: 1;
+    text-align: center;
+    border: 2px solid black;
+}
+
+.about-image {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 10px 20px black;
+
+}
+
+.about-text-container {
+    flex: 2;
+
+}
+
+.greeting {
+    color: gray;
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.about-headline {
+    color: white;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.about-description {
+    margin-bottom: 15px;
+    color: white;
+    text-align: justify;
+
+
+
+
+}
+
+.about-bottom {
+    margin-top: 30px;
+
+}
+.btnoo-container {
+            
+        }
+        .btnoo {
+            width: 15%;
+            height: 50px;
+            background-color: #896129;
+            border: 2px solid #896129;
+            color: white;
+            justify-content: center;
+            
+         border-radius: 60px;   
+        }
+
+        .btnoo:hover{
+            background-color: rgba(0,250,154,0.300);
+        }
+        .servic{
+    width: 1350px;
+    height: 650px;
+    background-color:black;
+    position: absolute;
+    margin-bottom:-2750px;
+    border-radius: 30px;
+
+}
+.sectionod-title {
+    font-size: 40px;
+    font-weight: 600;
+    text-align: center;
+    position: relative;
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+    color: white;
+}
+
+.sectionod-title span{
+    color: mediumspringgreen;
+}
+.sectionoo-title {
+    font-size: 17px;
+    font-weight: 20;
+    text-align: center;
+    position: relative;
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+    color: white;
+}
+
+.sectionod-title::after {
+    content: "";
+    position: absolute;
+    text-align: center;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%);
+    width: 60px;
+    height: 4%;
+    
+}
+.servicus{
+    width: 1350px;
+    height: 650px;
+    background-color:black;
+    position: absolute;
+    margin-bottom:-3850px;
+    border-radius: 30px;
+
+}
+.image{
+    background-image: url(kopi.jpg);
+    width: 35%;
+    height: 280px;
+    background-size: contain;
+    color: white;
+    padding-left: 200px;
+    padding-bottom: -150px;
+    border-radius: 20px;
+}
+.images{
+    background-image: url(kopiii.jpg);
+    width: 35%;
+    height: 280px;
+    background-size: contain;
+    color: white;
+    padding-left: 200px;
+    padding-bottom: --150px;
+    margin-top: -280px;
+    margin-left: 600px;
+    border-radius: 20px;
+}
+.container2{
+    width: 100%;
+    height: 600px;
+}
+.product-container{
+            display: grid;
+            grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)) ;
+            gap: 20px;
+            padding: 40px;
+           
+
+        }
+        /*CARD*/
+        .card{
+            background: white;
+            border-radius: 15px;
+            padding:15px ;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transform: translateY(50px);
+            opacity: 0;
+            animation: fadeup 0.8s forwards;
+            margin-top: -55px;
+        }
+        /*Stagger effect*/
+        .card:nth-child(1){ animation-delay: 0.2s }
+        .card:nth-child(2){ animation-delay: 0.4s }
+        .card:nth-child(3){ animation-delay: 0.6s }
+        .card:nth-child(4){ animation-delay: 0.8s }
+
+        .image{
+            height: 180px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            background: #ddd;
+        }
+
+        /*Shimmer effect*/
+        
+        button{
+            background: #111;
+            color: white;
+            border: none;
+            padding:  10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: 0.3s;
+
+        }
+
+        button:hover{
+            background: #ff4d4d;
+            transform: scale(1.1);
+        }
+
+        .card:hover{
+            transform: perspective(100px) rotate(8deg) scale(1.05);
+            transition: 0.4s;
+            border: 2px solid #896129;
+            
+        }
+        @keyframes fadeup{
+            to{
+                transform: translateY(0);
+                opacity: 2;
+            }
+        }
+
+        @keyframes shimmer{
+            100%{
+                left:100%
+            }
+        }
+ .satu{
+   background: url(milkshake.jpg
+   
+   );
+ }
+.dua{
+    background: url(milkshake\ chocolate.jpg);
+}
+.tiga{
+    background: url(kopiii.jpg);
+}
+.Empat{
+    background: url(KEntang.jpg);
+}
+.card:hover{
+      border: 5px solid #896129
+      
+      ;
+}
+.container3{
+    width: 100%;
+    height: 500px;
+}
+.product-container2{
+            display: grid;
+            grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)) ;
+            gap: 20px;
+            padding: 40px;
+           
+
+        }
+        /*CARD*/
+        .card2{
+            background: white;
+            padding:15px ;
+            text-align: justify;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transform: translateY(50px);
+            opacity: 0;
+            animation: fadeup 0.8s forwards;
+            margin-top: -50px;
+            height: 300px;
+            border-radius: 20px;
+            width: 90%;
+            margin: 1%;
+        }
+        /*Stagger effect*/
+        .card2:nth-child(1){ animation-delay: 0.2s; margin-left: 2%; }
+        .card2:nth-child(2){ animation-delay: 0.4s }
+        .card2:nth-child(3){ animation-delay: 0.6s }
+        .card2:nth-child(4){ animation-delay: 0.8s; margin-right: 2%;}
+
+        .imagee{
+            height: 180px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            background: #ddd;
+        }
+        .one{
+            background: url(milkshake.jpg);
+            background-size: 100%;
+        }
+        .two{
+            background: url(milkshake\ chocolate.jpg);
+
+        }
+        .three{
+            background: url(kopiii.jpg);
+            background-size: 100%;
+        }
+        .four{
+            background: url(KEntang.jpg);
+            background-size: 290px;
+        }
+        .fourr{
+            background: url(KEntang.jpg);
+            background-size: 290px;
+        }
+        .fourrr{
+            background: url(ayam\ bakar.jpg);
+            background-size: 290px;
+        }
+        .card2:hover{
+            border:5px solid #896129;
+        }
+        .container4{
+            width: 100%;
+            height: 1000px;
+        }
+        .product-container3{
+            display: grid;
+            grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)) ;
+            gap: 20px;
+            padding: 40px;
+            margin-top: 20%;
+
+        }
+        /*CARD*/
+        .card3{
+            background: white;
+            
+            padding:15px ;
+            text-align: justify;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transform: translateY(50px);
+            opacity: 0;
+            animation: fadeup 0.8s forwards;
+            margin-top: -350px;
+            height: 400px;
+        
+        }
+        /*Stagger effect*/
+        .card3:nth-child(1){ animation-delay: 0.2s }
+        .card3:nth-child(2){ animation-delay: 0.4s }
+        .card3:nth-child(3){ animation-delay: 0.6s }
+        .card3:nth-child(4){ animation-delay: 0.8s }
+
+        .imageee{
+            height: 150px;
+            width: 130px;
+            
+            margin-bottom: 15px;
+            background: #ddd;
+        }
+
+        /*Shimmer effect*/
+        .shimmer{
+            position: relative;
+            overflow: hidden;
+        }
+
+        .shimmer::before{
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(
+                900deg,
+                transparent,
+                rgba(255,255,255,0.5),
+                transparent
+
+            );
+            animation: shimmer 1.5s infinite ;
+        }
+
+        button{
+            background: #111;
+            color: white;
+            border: none;
+            padding:  10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: 0.3s;
+
+        }
+
+        button:hover{
+            background: #ff4d4d;
+            transform: scale(1.1);
+        }
+
+        .card3:hover{
+            transform: perspective(100px) rotate(8deg) scale(1.05);
+            transition: 0.4s;
+            
+        }
+        @keyframes fadeup{
+            to{
+                transform: translateY(0);
+                opacity: 2;
+            }
+        }
+
+        @keyframes shimmer{
+            100%{
+                left:100%
+            }
+        }
+        .section-titlee {
+    font-size: 40px;
+    font-weight: 600;
+    text-align:center;
+    position: relative;
+    padding-bottom: 20px;
+    margin-top:220px;
+    color: black;
+    background: white;
+    
+}
+.wahid{
+    background: url(fotoorangktp1.jpg);
+    background-position: center;
+}
+
+.isnin{
+    background: url(fotoorangktp2.jpg);
+    background-position: center;
+}
+.salasa{
+    background: url(fotoorangktp3.jpg);
+    background-position: center;
+}
+h3{color: black;}
+p{
+    color: black;
+}
+.section-titlee span{
+    color:  orange;
+}
+
+        
+
+    </style>
+
+
+</head>
+
+
+<body>
+
+    <!--HEADER-->
+    
+    <nav class="navbar">
+        <a href="#" class="logo">D<span>cafe</span></a>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        <ul  class="nav-links">
+            <li><a href="#home2">Home</a></li>
+            <li><a href="#about">Tentang Kami</a></li>
+            <li><a href="#about2">Best Seller</a></li>
+            <li><a href="#services">Menu</a></li>
+            <li><a href="#contact">Correct Us</a></li>
+            <li><a href="slideloginregister.html" onclick="" >Login </a>
+
+
+
+            </a></li>
+        </ul>
+        <button class="chat">chat</button>
+       
+    </nav>
+
+    <!--HERO SLIDER-->
+    <section class="hero" id="home2">
+
+
+        <input type="radio" name="hero" id="h1">
+        <input type="radio" name="hero" id="h2">
+        <input type="radio" name="hero" id="h3">
+
+        <div class="hero-slides">
+            <div class="hero-slide bg1">
+                <div class="hero-content">
+                    <h1>Selamat Datang<br>di Dcafe<br></h1>
+                    <p>Rasanya Lezat Dan Bintang LIma</p>
+                    <a class="btn-main"  id="about">Lihat Lebih Lanjut</a>
+                </div>
+            </div>
+
+            <div class="hero-slide bg2">
+                <div class="hero-content">
+                    <h1>Live Video<br>Dog Training</h1>
+                    <p>Learn Directly From Expect Trainers</p>
+                    <a class="btn-main">Join Now</a>
+                </div>
+            </div>
+
+            <div class="hero-slide bg3">
+                <div class="hero-content">
+                    <h1>Smart<br>Dog Courses</h1>
+                    <p>Easy,Fast & Effective Training</p>
+                    <a class="btn-main">Explore</a>
+                </div>
+            </div>
+        </div>
+        <!--HERO NAV-->
+        <div class="hero-nav">
+            <label for="h1"></label>
+            <label for="h2"></label>
+            <label for="h3"></label>
+        </div>
+
+    </section>
+
+    <!-- Services-->
+     <section class="services" id="about">
+        <section class="about-me">
+        <div class="container">
+            <h3 class="section-title">Tentang<span> D</span><span>cafe</span></h3>
+            <h5 class="sectiono-title">Cafe Menarik Dengan Rasanya Yang nikmat <br> Siap Melayani Anda dengan Baik</h5>
+        
+            <div class="about-me-content">
+                <div class="about-image-container">
+                    <img src="Cafe.jpg" alt="" class="about-image">
+                </div>
+                <div class="about-text-container">
+                    <p class="greeting"></p>
+                    <h4 class="about-headline">Selamat Datang di Dcafe</h4>
+                    <h3></h3>
+                    <p class="about-description">Lokasi :<span> Jl.Moh Hatta <br><br><br>
+                        Jam Operasional : 09:00 - 00:00 <br><br><br>
+                        Telepon : +62 647 986 895 <br><br><br>
+                        Email : Dcafe.gmail.com <br><br>
+
+                    </p>
+                    <button type="Submit" class="btnoo">Reservasi Sekarang</button>
+                </div>
+                
+            </div>
+        </div>           
+     </section>
+     <section class="container2"  id="about2">
+        <h3 class="section-title" >Best Seller </span><span>D</span><span>cafe</span></h3>
+     <div class="product-container"> 
+    <div class="card">
+            <div class="image shimmer satu"></div>
+            <h3>MilkShake Strawberry</h3>
+            <p class="price">Rp 38.000</p>
+            <button>Beli Sekarang</button>
+            <a href="backasas.html"></a>.</a>
+        </div>
+
+        <div class="card">
+            <div class="image shimmer dua"></div>
+            <h3>MIlkShake Chocolate</h3>
+            <p class="price">Rp 38.000</p>
+            <button>Beli Sekarang</button>
+        </div>
+
+        <div class="card">
+            <div class="image shimmer tiga"></div>
+            <h3>-Capuccino</h3>
+        
+            <p class="price">Rp 33.000</p>
+            <button>Beli Sekarang</button>
+        </div>
+
+        <div class="card">
+            <div class="image shimmer Empat"></div>
+            <h3>Crispy French Fries</h3>
+            <p class="price">Rp 29.000</p>
+            <button>Beli Sekarang</button>
+        </div>
+     </div>
+     </section>
+     <section class="container3" >
+        <h3 class="section-title" id="services">Menu </span><span>D</span><span>cafe</span></h3>
+        <div class="product-container2">
+            <div class="card2">
+             <div class="imagee shimmer one"></div>
+            <h3>-MilkShake Strawberry <br><br>
+             <br><br>
+        </h3>
+            
+        </div>
+
+        <div class="card2">
+            <div class="imagee shimmer two"></div>
+            <h3>-MilkShake Chocolate <br><br>
+                <br><br>
+             <br><br>
+       <br><br>
+    </h3>
+            
+        </div>
+
+        <div class="card2">
+            
+            <h3>-Capuccino <br><br> <br><br>  <br><br></h3>
+        
+        </div>
+
+        <div class="card2">
+            <div class="imagee shimmer fourr"></div>
+            <h3>-Crispy French Fries <br><br>
+            <br><br>
+         <br><br>
+         <br><br>
+        </h3> 
+           
+        </div>
+        <div class="card2">
+            <div class="imagee shimmer fourrr"></div>
+            <h3>-Crispy French Fries <br><br>
+            <br><br>
+         <br><br>
+          <br><br>
+        </h3> 
+           
+        </div>
+        <div class="card2">
+            <div class="imagee shimmer four"></div>
+            <h3>-Crispy French Fries <br><br>
+            <br><br>
+        <br><br>
+          <br><br>
+        </h3> 
+           
+        </div>
+        
+
+            
+        </div>
+     </section>
+     <section class="container4">
+        <br><br><br><h3 class="section-titlee"  id="contact">Ulasan Tentang <span> D</span><span>cafe</span></h3>
+     <section class="product-container3">
+         <div class="card3">
+            <div class="imageee shimmer wahid"></div>
+            <h3>Sarah</h3>
+            
+            <br><br><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis odio consequatur, dolorem sunt dignissimos possimus neque recusandae nihil quaerat corporis facilis perspiciatis, facere beatae, at fugit laborum? Quod, quam quo. Sit aperiam consectetur praesentium nam, eos dolore aspernatur commodi saepe.</p>
+        </div>
+
+        <div class="card3">
+            <div class="imageee shimmer isnin"></div>
+            <h3>Yanti</h3>
+            
+            <br><br><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae dolores consectetur eum, quaerat quia quasi recusandae ipsa tenetur in libero assumenda temporibus consequuntur a facilis incidunt. Nulla soluta ex excepturi quidem velit eveniet! Ex, quo quod. In ut tempore quo!</p>
+        </div>
+
+        <div class="card3">
+            <div class="imageee shimmer salasa"></div>
+            <h3>Qeano</h3>
+            
+            <br><br><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt corrupti, dignissimos inventore reiciendis autem delectus? Ab ipsum quisquam a voluptatibus reprehenderit et natus expedita assumenda mollitia? Nemo hic illum adipisci aspernatur iusto inventore recusandae eos numquam quo, ipsam doloremque velit!</p>
+        </div>
+        
+
+        
+    </section>
+     </section>
+     
+ 
+
+    
+</body>
+
+</html>

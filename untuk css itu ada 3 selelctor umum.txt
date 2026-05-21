@@ -1,0 +1,31 @@
+untuk css itu ada 3 selelctor umum dipake
+1. selecrtion tag html contoh {<p>,<tr>,<table>}dst
+yang berhubungan 
+2. selection class = kalua di css menggunakan .{titik}
+dan html menggunaan class
+3. selector id = kalua di css mengunakkan #{kress} dan html
+menggunakan ID
+
+kombinasi selector
+h1,h2,h3
+ menggunkan koma ,
+
+color untuk tulisan 
+
+margin mendorong Jarak dari luar 
+padding mendorong Jarak dari dalam
+
+menambahkan padding 10 di elemen
+div{
+   padding:10px
+}
+
+kalo mau main top tarok didepan dan seterusnya
+
+jika
+padding : 2px 2px 2px
+
+top,leftright,bottom
+flex end dibawah
+flex start ditas
+center di tengah

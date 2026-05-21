@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Animasi</title>
+    <style>
+        body{
+            margin: 0;
+            font-family: arial;
+            background: #f4f6f9;
+        }
+
+        /*Header*/
+        header{
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /*Container*/
+        .product-container{
+            display: grid;
+            grid-template-columns:repeat(auto-fit, minmax(350px, 1fr)) ;
+            gap: 20px;
+            padding: 40px;
+
+        }
+        .product-container h1{
+    
+            position: absolute;
+            margin-top: -29px;
+        }
+        /*CARD*/
+        .card{
+            background: white;
+            border-radius: 15px;
+            padding:15px ;
+            text-align: left;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transform: translateY(50px);
+            opacity: 0;
+            animation: fadeup 0.8s forwards;
+            margin-top: 10px;
+        }
+        .cardr{
+            background: white;
+            border-radius: 15px;
+            padding:15px ;
+            text-align: left;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transform: translateY(50px);
+            opacity: 0;
+            animation: fadeup 0.8s forwards;
+            margin-top: 90px;
+        }
+        
+        /*Stagger effect*/
+        .card:nth-child(1){ animation-delay: 0.2s }
+        .card:nth-child(2){ animation-delay: 0.4s }
+        .card:nth-child(3){ animation-delay: 0.6s }
+        .card:nth-child(4){ animation-delay: 0.8s }
+
+        
+        
+        .image{
+            height: 180px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            background: #ddd;
+            
+        }
+        .satu{     background: url(kopi.jpg); background-size: 350px;    }
+        .dua{     background: linear-gradient(black,white);     }
+        .tiga{     background: linear-gradient(red,blue);     }
+        .empat{     background: linear-gradient(green,white,yellow);     }
+        .lima{     background: linear-gradient(orange,blue);     }
+        .enam{     background: linear-gradient(orange,red,pink);     }
+
+        /*Shimmer effect*/o
+        .shimmer{
+            position: relative;
+            overflow: hidden;
+        }
+
+        .shimmer::before{
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(
+                900deg,
+                transparent,
+                rgba(255,255,255,0.5),
+                transparent
+            
+
+            );
+            
+            animation: shimmer 1.5s infinite ;
+        }
+        
+
+        
+        @keyframes fadeup{
+            to{
+                transform: translateY(0);
+                opacity: 2;
+            }
+        }
+
+        @keyframes shimmer{
+            100%{
+                left:100%
+            }
+        }
+        .shop{
+            position: absolute;
+        }
+        .category{
+            position: absolute;
+            padding-top: 400px;
+
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Myshop</h1>
+    </header>
+
+    <section class="product-container">
+        <h1 class="shop">Feature Products</h1>
+
+        <div class="card">
+            <div class="image satu"></div>
+           
+            <h3>exbord Y168A</h3>
+            <p class="price">Rp 199.000</p>
+            
+        </div>
+
+        <div class="card">
+            <div class="image dua shimmer"></div>
+            
+            <h3>Pro X168A</h3>
+            <p class="price">Rp 299.000</p>
+            
+        </div>
+
+        <div class="card">
+            <div class="image tiga shimmer"></div>
+            
+            <h3>Speaker P166A</h3>
+            <p class="price">Rp 149.000</p>
+            
+        </div>
+        <h1 class="category">Shop By Category</h1>
+        
+        <div class="cardr">
+            <h3>Speaker</h3>
+            <p class="price">Rp 249.000</p>
+            
+            <div class="image empat shimmer"></div>
+            
+            
+           
+        </div>
+        <div class="cardr">
+            <h3>Accecories</h3>
+            <p class="price">Rp 249.000</p>
+            
+            <div class="image lima shimmer"></div>
+            
+            
+        </div>
+        <div class="cardr">
+            <h3>wireless charger</h3>
+            <p class="price">Rp 249.000</p>
+           
+            <div class="image enam shimmer"></div>
+            
+            
+            
+        </div>
+
+    </section>
+    
+</body>
+</html>

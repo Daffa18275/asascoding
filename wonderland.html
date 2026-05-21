@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: url(images.jpg);
+            background-size: 1500px;
+            min-height: 100vh;
+            
+        }
+
+        .navbar {
+            background: transparent;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+            height: 70px;
+     }
+
+     .navbar .logo {
+        font-size: 1.8rem;
+        font-weight: bold;
+        color: white;
+        text-decoration: none;
+        letter-spacing: 1px;
+     }
+
+     .navbar .nav-links {
+        display: flex;
+        list-style: none;
+     }
+
+     .navbar .nav-links li {
+        margin-left: 2rem;
+     }
+
+     .navbar .nav-links a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 1rem;
+        position: relative;
+        transition: all 0.3s ease;
+        padding: 0.5rem 0;
+     }
+
+     .navbar .nav-links a::after {
+        content: "";
+        position: center;
+        padding-left: 40px;
+        padding-right:50px;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 2px;
+        b
+        transition: width 0.3 ease;
+     }
+
+     .navbar .nav-links a:hover::after {
+        width: 100%;
+     }
+
+     .navbar .nav-links a:hover {
+        color: white;
+        transform: translateY(-2px);
+     }
+
+     .navbar .nav-links a.active {
+        color: white;
+     }
+
+     .navbar .nav-links a.active::after {
+        width: 100%;}
+     .content {
+        padding: 2rem;
+        margin-top: 90px;
+        max-width: 1200px;
+        margin-left: auto;
+        margin-right: auto;
+     }
+    
+
+     .hero {
+        text-align: center;
+        padding: 4rem 2rem;
+        
+        border-radius: 20px;
+        margin-bottom: 2rem;
+        backdrop-filter: blur(10px);
+     }
+
+     .hero h1 {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+        color: white;
+     }
+     .hero h4{
+        color: white;
+     }
+
+     .hero p {
+        font-size: 1.2rem;
+        color: rgba(225, 225, 225, 0.9);
+        line-height: 1.6;
+     }
+     .hamburger {
+        display: none;
+        flex-direction: column;
+        cursor: pointer;
+        padding: 0.5rem;
+     }
+
+     .hamburger span {
+        width: 25px;
+        height: 3px;
+        background: #333;
+        margin: 3px 0;
+        transition: 0.3s;
+     }
+
+     #menu-toggle {
+        display: none;
+     }
+
+     #menu-toggle:checked ~ .hamburger span:nth-child(1) {
+        transform: rotate(-45deg) translate(-5px, 6px);
+     }
+
+     #menu-toggle:checked ~ .hamburger span:nth-child(2) {
+        opacity: 0;
+     }
+
+     #menu-toggle:checked ~ .hamburger span:nth-child(3) {
+        transform: rotate(45deg) translate(-5px, -6px);
+     }
+
+     @media (max-width: 768px) {
+        .navbar {
+            padding: 0 1rem;
+            height: 60px;
+        }
+
+        .navbar .logo {
+            font-size: 1.5rem;
+        }
+
+        .hamburger {
+            display: flex;
+        }
+
+        .navbar .nav-links {
+            position: absolute;
+            top: 60px;
+            left: 0;
+            right: 0;
+            background: rgba(225, 225, 225, 0.95);
+            flex-direction: column;
+            padding: 1rem 0;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+            transform: translateY(-100%);
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+
+         #menu-toggle:checked ~ .nav-links {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+     }
+
+     .navbar .nav-links li {
+        margin: 0.5rem 0;
+        text-align: center;
+     }
+
+     .hero h1 {
+        font-size: 2rem;
+     }
+
+     .hero p {
+        font-size: 1rem;
+     }
+     }
+    
+         
+
+
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#" class="logo">Wonderland</a>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        <ul  class="nav-links">
+            <li><a href="#Tours">Tours</a></li>
+            <li><a href="#Divisions">Divisions</a></li>
+            <li><a href="#About us" class="active">About us</a></li>
+            <li><a href="#news">About</a></li>
+            <li><a href="#Voncancies"> Velocity</a></li>
+            <li><a href="#">Contact</a></li>
+            
+            
+        </ul>
+        <input type="Radio">
+    </nav>
+
+    <div class="content">
+        <section class="hero">
+            <h4>WELCOME TO YOUR</h4>
+            <h1>Wonderland</h1>
+            <p>We organize tours in rusia and neighboring countles.<br>Discover the beauty of your home country with wonderland tour</p> 
+        </section>
+</body>
+</html> 

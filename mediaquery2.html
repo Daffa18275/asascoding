@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsif dengan media quary</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .header,
+        .footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .sidebar,
+        .main {
+            flex: 1;
+            padding: 10px;
+        }
+
+        .sidebar {
+            background-color: #f4f4f4;
+        }
+
+        .main {
+            background-color: #eaeaea;
+        }
+        @media (max-width:800px) {
+            .container{
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width:600px) {
+            .header,
+            .footer{
+                font-size: 14px;
+            }
+
+            .content{
+                padding:10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">Header</div>
+    <div class="content">
+        <div class="container">
+            <div class="sidebar">Sidebar </div>
+            <div class="main">Main Content</div>
+        </div>
+    </div>
+    <div class="footer">Footer</div>
+</body>
+
+</html>

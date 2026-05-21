@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+
+        .body{
+            margin: 0;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            color: white;
+            background: black;
+        }
+
+        .site header{
+            position: fixed;
+            border: 2px solid green;
+            top: 0;
+            left: 0;
+            right: 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 24px 48px;
+            z-index: 30;
+            /*deg itu adalah derajat didalam css*/
+            background: linear-gradient(180deg, rgb(165, 42, 42), transparent);
+        }
+
+        .brand{
+            border: 2px solid green;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-size: 45px;
+            font-weight: 700;
+            letter-spacing: 2px;
+
+        }
+
+        .nav a{
+            color: antiquewhite;
+            text-decoration: none;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav a.active{
+            color: yellowgreen;
+
+        }
+
+        .nav a::after{
+            content: "";
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            top: 0;
+            width: 3px;
+            height: 2px;
+            background: orange;
+            transition: width 0.3 ease;
+
+        }
+
+        .nav a:hover {
+            color: brown;
+        }
+
+        .a:hover::after{
+            width: 100%;
+        }
+
+        .hero{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            border: 2px solid green;
+            padding: 160px 28px 80px;
+            background-image: url(kopi.jpg);
+            background-size: cover;
+            background-position: center center;
+            position: relative;
+
+        }
+
+        .hero::before{
+            content: "";
+            position: absolute;
+            background: black;
+            z-index: 0;
+            inset: 0;
+
+        }
+
+        .hero-inner{
+            position: relative;
+            /* z-index digunakan untuk garis miring atau diagonal*/
+            /*y-index digunalkan tumtuk garis tegak lurus ataua vertikal*/
+            /*xindex digunalkan tumtuk garis mendatar atau l*/
+            z-index: 2;
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+            border: 2px solid green;
+        }
+
+        .subhead{
+            color: yellow;
+            font-size: 30px;
+            margin-bottom: 10px;
+            font-weight: 300;
+            border: 2px solid green;
+        }
+
+        .headline {
+            font-size: 200;
+            line-height: 0.9;
+            font-weight: 700;
+            letter-spacing: 6px;
+            margin: 12px 0 18px;
+            color: azure;
+            text-transform: uppercase;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        .since{
+            font-size: 40px;
+            font-weight: 700;
+            margin-top: 6px;
+            letter-spacing: 3px;
+
+        }
+        .hint{
+            position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 14px;
+            text-align: center;
+            font-size: 13px;
+            color: white;
+            z-index: 40;
+
+
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header"></header>
+        <div class="brand">KOffe</div>
+        <nav class="nav">
+            <a href="" class="active">home</a>
+            <a href="">About</a>
+            <a href="">Service</a>
+            <a href="">Menu</a>
+            <a href="">Contact</a>
+        </nav>
+
+    </header>
+    <main>
+        <section class="hero" role="banner">
+            <div class="arrow-left"></div>
+            <div class="hero-inner">
+                <div class="subhead">UP HAVE BEEN SERVING</div>
+                <div class="headline">Coffe</div>
+                <div class="since">since 1958</div>
+            </div>
+
+        </section>
+        <div class="hint">copyright@bguis2344</div>
+    </main>
+
+
+</body>
+
+</html>

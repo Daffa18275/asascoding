@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pseudo CSS ( Class dan Element)</title>
+</head>
+<!-- : hover - menargetkan elemen saat kursor di atasnya. :focus - menargetkan elemen saat berada dalam fokus, seperti inpu yang sedang diketik.
+ ;nth-child(n) - menargetkan elemen bedasarkan urutan merka dalam induknya.
+:first-child-menargetkan elemen yang merupakan anak pertama dari induknya.
+:last-child-menargetkan elemen yang merupakan anak terakhir dari induknya. -->
+
+<style>
+    /*pseudocode class karena titik duanya hanya satu*/
+    input:focus {
+        border-color: blue;
+    }
+
+    p:first-child {
+        font-size: 20px;
+        color: brown
+    }
+
+    .simbol:hover {
+        width: 100px;
+        height: 80px;
+        background-color: yellow;
+        border-color: black;
+    }
+    .container h2 span:first-child {
+        color:orange
+        /* F warna */
+    }
+
+    .container h2 span:last-child {
+        color:rgb(165, 42, 42)
+        /* L warna */
+
+    }
+
+    .konten h4 span:first-child {
+        color:rgb(255, 0, 0)
+        /* F warna */
+    }
+
+    .konten h4 span:last-child {
+        color:rgb(235, 148, 194)
+        /* L warna */
+
+    }
+    /*pseudocode ELEMEN karena titik duanya hanya satu
+     untuk ::before/ ::after tambahkan content */
+    p::first-letter { font-size: 200%; color:blue; }
+    p::before { content:"Saya html"; font-weight: bold; }
+    p::after { content: "ready"; color: red; }
+</style>
+
+<body>
+    <input type="text" placeholder="Masukkan Nama Saya">
+    <div class="container">
+        <h2><span>F</span>ilm <span>B</span>aru</h2>
+    </div>
+    <div class="konten">
+    <h4><span>J</span>udul <span>F</span>ilm</h4>
+    </div>
+    <button class="simbol">klik saya</button>
+    <p> anak kelas 7C sampai dengan 7J</p>
+
+</body>
+
+</html>

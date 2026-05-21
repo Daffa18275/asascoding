@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsif Dengan Media Query</title>
+    <style>
+        .container{
+            display: flex; 
+            flex-direction: row;
+            border-radius: 2px solid red;
+            background-color: aqua;
+        }
+
+        P {font-size: 100px;
+            color: yellow;
+        }
+        @media(min-width: 800px)  {
+            .container{
+                flex-direction: row;
+            border-radius: 2px solid rgb(23, 0, 128);
+            background-color: rgb(226, 122, 43);
+            
+
+            }
+            P{
+                font-size: 20px;
+                color: brown;
+            }
+        }
+    
+    </style>
+</head>
+<body>
+    <div class="container">
+    <p>Contoh Bentuk Tulisan Pada Media Query</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>latihan html</title>
+</head>
+
+<body>
+  ini adalah heading ( h1 s/d h6)
+  <!--heading-->
+  <!--ini merupakan komentar pada html-->
+  <h1>Belajar HTML</h1>
+
+  <!--ini membuat paragraf-->
+  <P>saya lagi membuat website HTML menggunakan visual code
+    dan saya dari kelas 7
+  </P>
+  <!--untuk list-->
+  <!--1. untuk list pakai simbol (unorder list)-->
+  <ul>
+    <li>badiminton</li>
+    <li>sepak bola</li>
+    <li>berenanang</li>
+    <li>naik sepeda</li>
+    <ul>
+
+      <!--2. untuk list pakai angka (order list)-->
+      <ol>
+        <li>badminton</li>
+        <li>badminton</li>
+        <li>badminton</li>
+        <li>badminton</li>
+      </ol>
+
+      <!-- untuk membuat garuis baru menggunakan <br>-->
+      <!--untuk membuat garis miring menggunkan <em>-->
+      <!--untuk membuat tulis tebal menggunakan <strong>-->
+      <!--untuk membuat garis lurus menggunakan <hr>-->
+      <p> ini merupakan coding pertama saya di kelas 7 <br> untuk semester ganjil oleh karna itu
+        <em>coding</em>merupakan bahasa pemograman <strong>pemograman</strong></p><br>
+      <hr>
+      <!--cara membuat tabel di html-->
+      <h3>Jadwal mata pelajaran</h3>
+      <table border="1" cellpadding="1">
+        <tr>
+          <th>No.</th>
+          <th>nama</th>
+          <th>jadwal pelajaran</th>
+          <th>hari</th>
+        </tr>
+        <tr>
+          <td>1.</td>
+          <td>evan</td>
+          <td>matematika</td>
+          <td>senin</td>
+        </tr>
+        <tr>
+          <td>2.</td>
+          <td>rendy</td>
+          <td>b.indo</td>
+          <td>senin</td>
+        </tr>
+        <tr>
+          <td>3.</td>
+          <td>budi</td>
+          <td>kamis</td>
+          <td>senin</td>
+        </tr>
+      </table>
+      <!--menampilkan gambar-->
+      <!--kalau width untuk lebar gambar -->
+      <!-- kalau height untuk tinggi gambar -->
+      <img src="tes.jpg" width="700px" height='500px'>
+
+      <!--membuat form di html -->
+      <h3>form pendaftaran</h3><br>
+
+      <form>
+        <fieldset>
+          <legend>data form pendaftaran</legend>
+          <label form="nama_lengkap">nama lengkap </label>
+          <input type="text"><br>
+          <label for="namapanggilan">nama panggilan </label>
+          <input type="text"><br>
+          <label for="tgllahir">tanggal lahir</label>
+          <input type="date"><br>
+          <label for="jk">jenis kelamin</label>
+          <input tyepe="radio" name="jk">laki-laki
+          <input tyepe="radio" name="jk">perempuan<br>
+          <label for="pendidikan">pendidikan</label>
+          <select name="pendidikan">
+            <option value="tk">TK </option>
+            <option value="sd">sd </option>
+            <option value="smp">smp </option>
+          </select><br>
+          <label for="makanan_kesukaan">makanan kesukaan</label>
+          <input type="checkbox" name="hoby" value="nasi padang">Nasi Padang
+          <input type="checkbox" name="hoby" value="indomie">indomie<br>
+          <input type="submit" name="submit" value="kirim">
+        </fieldset>
+
+      </form>
+
+      <!--untuk membuat link menggunakan a-->
+      <a href="www.youtube.com" target="_blank">link youtube saya</a>
+</body>
+
+</html>

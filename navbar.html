@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+        .navbar{
+            background-color: rgba(255,255,255,0.95);
+            box-shadow: 0px 2px 20px rgba(0,0,0,0.1);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+            height: 70px;
+        }
+        .navbar .logo{
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #667eea;
+            text-decoration: none;
+            letter-spacing: 1px;
+
+        }
+
+        .navbar .nav-links{
+            display: flex;
+            list-style: none;
+
+        }
+
+        .navbar .nav-links li{
+            margin-left: 2rem;
+        }
+
+        .navbar .nav-links a {
+            color: #333;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1rem;
+            position: relative;
+            transition: all 0.3s ease;
+            padding: 0.5rem 0;
+            
+
+        }
+
+
+
+        .navbar .nav-links a::after{
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(45deg, #667eea,#764ba2);
+            transition: width 0.3s ease;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="#" class="logo">MyWebsite</a>
+        <input type="checkbox" id="menu-toogle">
+        <label for="menu-toogle" class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="content">
+        <section class="hero">
+            <h1>navbar Profesional dengan HTML & CSS</h1>
+            <p>Selamat datang di website kami. Navbar ini dirancang dengan tampilan modern dan responsif HAnya
+                Menggunakan HTML dan CSS.</p>
+        </section>
+
+        <section id="about">
+            <h2>Tentang Kami</h2>
+            <p>Kami Menyediakan Layanan Terbaik Untuk Kebutuhan anda. Dengan desain yang elegan dan fungsional, website
+                ini siap memberikan pengalaman yang menyenangkan.</p>
+        </section>
+
+        <section id="services">
+            <h2>layanan kami</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dicta, a!lorem Lorem ipsum, dolor sit amet
+                consectetur adipisicing elit. Voluptate, dignissimos?.</p>
+        </section>
+
+        <section id="content">
+            <h2>kontak</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga nesciunt eius culpa sed corrupti assumenda
+                animi ipsum consequatur libero nostrum.</p>
+        </section>
+    </div>
+</body>
+
+</html>
